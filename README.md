@@ -7,6 +7,7 @@
 
 <a href="https://srinivas14aiml.github.io/Srinivas-portfolio/"><img src="https://img.shields.io/badge/%F0%9F%9A%80%20Live%20Portfolio-Visit-00C9A7?style=for-the-badge"/></a>
 <a href="https://www.linkedin.com/in/srinivas-devalla-22305328b/"><img src="https://img.shields.io/badge/LinkedIn-6K%2B%20Followers-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<img src="https://img.shields.io/badge/Internship-Web%20Dev%20%40%20Axlero%20(Completed)-E11D48?style=for-the-badge"/>
 <a href="mailto:devallasrinivas14@gmail.com"><img src="https://img.shields.io/badge/Gmail-Hire%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 <a href="https://srinivas14aiml.github.io/Srinivas-portfolio/resume.pdf"><img src="https://img.shields.io/badge/Resume-Download-FF6B6B?style=for-the-badge&logo=adobeacrobatreader&logoColor=white"/></a>
 
@@ -28,6 +29,7 @@
 |:--|:--|:--|
 | Backend / Full-Stack (Java Spring Boot, React) | Secure REST APIs, JWT auth, PostgreSQL, role-based access | QR Attendance System (dynamic QR tokens + JWT) |
 | AI / ML Engineering | Predictive models with explainability (SHAP), NLP chatbots, forecasting | Cognizant Runner-Up · ClimaCore · Student AI Chatbot |
+| Real internship experience | Remote team project work, mentor-led training (22 hrs) and weekly project reviews | Web Development Intern, Axlero Solutions (Aug – Nov 2026) |
 | Leadership and ownership | Organising 24-hour national hackathons end to end | President, HackSpace Club · 100+ contributors |
 | Learning speed | 20+ repos, certifications from AWS, IIT Kharagpur, IBM, ServiceNow, Salesforce | See certifications below |
 
@@ -75,6 +77,7 @@ status:      🟢 Open to opportunities (graduating 2027)
 
 | 🥇 | Achievement | Detail |
 |:-:|---|---|
+| 🌐 | **Web Development Internship** | Completed at Axlero Solutions (Remote, Aug – Nov 2026), certificate issued 14 Nov 2026 |
 | 🏅 | **VISIONAVA 2K25** | Top Performer, national hackathon. Gen-AI academic assistant chatbot |
 | 🥈 | **Cognizant Technoverse 2026** | Runner-Up. Healthcare 30-day readmission prediction with SHAP explainability |
 | 🌍 | **TEJAS 2K26 Expo** | ClimaCore, IoT + ML microclimate forecasting platform |
@@ -231,6 +234,10 @@ Driving technical culture, national hackathons and AI engineering initiatives at
 ---
 
 ## 💼 Experience & Training
+
+> ### 🌐 Internship Spotlight: Web Development Intern · Axlero Solutions
+> **Remote · Aug – Nov 2026 · Completed ✅**
+> Worked in a remote team of 5–6 interns on a guided web development project, completed 22 hours of live mentor-led training and presented progress in weekly project reviews. Completion certificate issued 14 Nov 2026.
 
 | Period | Program | Highlights |
 |---|---|---|
