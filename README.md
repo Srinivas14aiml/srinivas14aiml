@@ -234,6 +234,7 @@ Driving technical culture, national hackathons and AI engineering initiatives at
 
 | Period | Program | Highlights |
 |---|---|---|
+| **Aug – Nov 2026** | 🌐 **Axlero Solutions: Web Development Intern** (Remote) | Built web applications with React/JavaScript and REST API integration in a team project; 22 training hours with weekly project reviews; completion certificate issued 14 Nov 2026 |
 | **Jun 2026** | ⚙️ **ServiceNow Virtual Internship** | Agentic AI, Flow Designer, Automated Test Framework |
 | **Jan – Feb 2025** | 🏢 **Deloitte Data Analytics Simulation** | Forensic technology, fraud detection and risk assessment, Power BI visualisation |
 | **2024 – 25** | 🧠 **Code Alpha AI Internship** | Hands-on AI projects including a language translation tool and FAQ chatbot |
@@ -249,8 +250,9 @@ Driving technical culture, national hackathons and AI engineering initiatives at
 | | | |
 |:-:|:-:|:-:|
 | ☁️ **AWS Academy**<br/>Cloud Foundations (20 hrs) | 🎓 **NPTEL IIT Kharagpur**<br/>Machine Learning, Elite (22.92/25) | ⚙️ **ServiceNow**<br/>Virtual Internship, Agentic AI |
-| 🤖 **Salesforce**<br/>Agentblazer Champion | 🛡️ **Zscaler**<br/>Cybersecurity EDU-102, Zero Trust | 🐍 **IBM**<br/>Data Analysis with Python |
+| 🤖 **Salesforce**<br/>Agentblazer Champion | 🛡️ **Zscaler**<br/>Cybersecurity EDU-102, Zero Trust | 🐍 **IBM (Cognitive Class)**<br/>[Data Analysis with Python](https://courses.cognitiveclass.ai/certificates/3eae004a69d34ccd9d54a5d01553860e), Jan 2025 |
 | 🏢 **Deloitte**<br/>Data Analytics Simulation | 📈 **PwC**<br/>Power BI Simulation | 🏆 **Cognizant**<br/>Technoverse Hackathon 2026 |
+| 🌐 **Axlero / IntelleQ Academy**<br/>Web Development, Internship & Training Completion | 🧪 **Qwik Test × Infyntrek**<br/>Data Science & ML entrance test | |
 
 </div>
 
