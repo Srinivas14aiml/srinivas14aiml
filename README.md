@@ -234,7 +234,7 @@ Driving technical culture, national hackathons and AI engineering initiatives at
 
 | Period | Program | Highlights |
 |---|---|---|
-| **Aug – Nov 2026** | 🌐 **Axlero Solutions: Web Development Intern** (Remote) | Built web applications with React/JavaScript and REST API integration in a team project; 22 training hours with weekly project reviews; completion certificate issued 14 Nov 2026 |
+| **Aug – Nov 2026** | 🌐 **Axlero Solutions: Web Development Intern** (Remote) | Remote web development internship with team project work and weekly project reviews; 22 training hours; completion certificate issued 14 Nov 2026 |
 | **Jun 2026** | ⚙️ **ServiceNow Virtual Internship** | Agentic AI, Flow Designer, Automated Test Framework |
 | **Jan – Feb 2025** | 🏢 **Deloitte Data Analytics Simulation** | Forensic technology, fraud detection and risk assessment, Power BI visualisation |
 | **2024 – 25** | 🧠 **Code Alpha AI Internship** | Hands-on AI projects including a language translation tool and FAQ chatbot |
